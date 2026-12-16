@@ -1,3 +1,38 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>pages-test-2</title></head>
-<body style="font-family:sans-serif;margin:3em"><h1>pages-test-2</h1><p>GitHub Pages test page 2.</p></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pages Test 2</title>
+<style>
+  :root { --bg:#f6f5f1; --fg:#1d1d1f; --muted:#6e6e73; --line:#e3e1da; --accent:#b4532a; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#141416; --fg:#f2f2f3; --muted:#9a9aa1; --line:#2a2a2e; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100vh; display:grid; place-items:center; padding:2rem;
+         background:var(--bg); color:var(--fg);
+         font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans TC",sans-serif; }
+  main { width:100%; max-width:34rem; }
+  .tag { font-size:.8rem; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); font-weight:600; }
+  h1 { margin:.4rem 0 .6rem; font-size:clamp(2.2rem,7vw,3.4rem); line-height:1.1; letter-spacing:-.02em; text-wrap:balance; }
+  p { margin:0; color:var(--muted); }
+  hr { border:0; border-top:1px solid var(--line); margin:2rem 0 1rem; }
+  footer { font-size:.85rem; color:var(--muted); display:flex; justify-content:space-between; gap:1rem; flex-wrap:wrap; }
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+</style>
+</head>
+<body>
+<main>
+  <div class="tag">Page 2</div>
+  <h1>Hello from GitHub Pages</h1>
+  <p>A simple test page served from the <code>pages-test-2</code> repository.</p>
+  <hr>
+  <footer>
+    <span>Status: online</span>
+    <a href="https://github.com/advchriske/pages-test-2">View repository</a>
+  </footer>
+</main>
+</body>
+</html>
